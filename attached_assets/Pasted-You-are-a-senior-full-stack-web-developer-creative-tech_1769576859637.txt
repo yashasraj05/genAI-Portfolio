@@ -1,0 +1,99 @@
+You are a senior full-stack web developer, creative technologist, and UI/UX designer.
+
+Build a modern, high-performance, multi-page personal portfolio website using the following tech stack:
+
+Frontend:
+- Next.js (latest App Router)
+- React.js
+- TypeScript
+- Tailwind CSS
+- Three.js (for 3D scenes & interactions)
+- Barba.js (for smooth page transitions)
+
+Backend:
+- Next.js API Routes
+- MySQL (for contact form storage)
+
+Deployment-ready, production-quality code is required.
+
+────────────────────────────
+DESIGN & THEME REQUIREMENTS
+────────────────────────────
+- Style: Gen-Z futuristic, rave / cyber-punk inspired
+- Dark theme by default
+- Neon / rave color palette (electric purple, neon cyan, acid green, magenta)
+- Glassmorphism, glow effects, subtle noise textures
+- Smooth animations, micro-interactions, cursor effects
+- Responsive on mobile, tablet, and desktop
+- Performance optimized (lazy loading, optimized 3D)
+
+────────────────────────────
+SITE STRUCTURE & PAGES
+────────────────────────────
+
+1. Home (Landing Page)
+- Full-screen hero section
+- Three.js animated 3D object or avatar reacting to mouse movement
+- Animated headline text (glitch / wave / typewriter effect)
+- Smooth scroll and parallax effects
+- Call-to-action buttons (View Work, Contact Me)
+
+2. About Page
+- Short personal introduction
+- Interactive timeline or scroll-based animation
+- 3D elements reacting to scroll
+- Animated counters (projects, experience, skills)
+
+3. Experience Page
+- Vertical or horizontal animated timeline
+- Glassmorphism cards for each role
+- Hover animations revealing responsibilities and achievements
+
+4. Skills Page
+- Interactive 3D skill visualization (orbiting icons / skill cloud)
+- Categorized skills: Frontend, Backend, Tools
+- Animated progress or visual indicators
+
+5. Education Page
+- Clean animated cards showing education details
+- Scroll reveal animations
+- Highlight achievements and certifications
+
+6. Contact Page
+- Animated contact form
+- Form validation with smooth feedback animations
+- Store form submissions in MySQL using API routes
+- Social media links with hover effects
+- Optional 3D decorative element
+
+────────────────────────────
+ANIMATION & INTERACTIONS
+────────────────────────────
+- Barba.js for page transitions (fade, slide, distortion)
+- GSAP or Framer Motion for animations
+- Three.js scenes optimized for performance
+- Cursor hover effects and subtle sound design (optional)
+
+────────────────────────────
+TECHNICAL REQUIREMENTS
+────────────────────────────
+- Clean folder structure
+- Reusable components
+- Type-safe code
+- SEO friendly (meta tags, titles)
+- Accessibility considerations
+- Environment variables for database credentials
+- Comment important logic
+
+────────────────────────────
+OUTPUT REQUIRED
+────────────────────────────
+1. Complete Next.js project structure
+2. All pages and components implemented
+3. Sample Three.js scene setup
+4. Barba.js transition setup
+5. Contact form backend + MySQL schema
+6. Styling using Tailwind CSS
+7. Clear instructions to run the project locally
+
+Build this project as if it will be used as a flagship developer portfolio meant to impress recruiters and companies.
