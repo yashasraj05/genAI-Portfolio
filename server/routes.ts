@@ -27,15 +27,26 @@ export async function registerRoutes(
   });
 
   // Seed database with a welcome message if empty
-  const existingMessages = await db.select().from(messages).limit(1);
-  if (existingMessages.length === 0) {
+  if (db) {
+    const existingMessages = await db.select().from(messages).limit(1);
+    if (existingMessages.length === 0) {
+      await storage.createMessage({
+        name: "Replit Agent",
+        email: "agent@replit.com",
+        subject: "Welcome to your Portfolio",
+        message: "This is a sample message to verify your database connection. Your contact form is ready to receive submissions!",
+      });
+      console.log("Seeded database with welcome message");
+    }
+  } else {
+    // For MemStorage, always seed since it's fresh on start
     await storage.createMessage({
       name: "Replit Agent",
       email: "agent@replit.com",
       subject: "Welcome to your Portfolio",
       message: "This is a sample message to verify your database connection. Your contact form is ready to receive submissions!",
     });
-    console.log("Seeded database with welcome message");
+    console.log("Seeded in-memory storage with welcome message");
   }
 
   return httpServer;
